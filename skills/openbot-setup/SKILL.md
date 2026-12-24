@@ -30,8 +30,10 @@ metadata:
    | 상황 | 방식 |
    |---|---|
    | 처음 써 봄 | 데스크톱 앱 |
-   | 노트북을 자주 끔 | Docker·Linux 서버 |
+   | 늘 켜 둔 컴퓨터가 있음 | Docker·Linux 서버 |
    | 서버 관리가 싫음 | 유료 호스팅 |
+
+   Docker 에이전트는 `/data` 안에서 일한다. 내 컴퓨터의 파일과 앱은 보지 못한다. 자주 끄는 노트북에서는 Docker도 함께 멈춘다.
 
 3. [설치 방법](references/install.md)대로 설치한다. 주소는 `openbot.run`이다. `open.bot`과 `openbot.org`는 다른 제품이다.
 4. [모델 연결](references/providers.md)에서 제공자를 **하나만** 연결한다. 로그인은 사용자가 직접 한다.

@@ -21,5 +21,5 @@ Claude Code 같은 도구에서 OpenBot 에이전트에게 일을 맡길 수 있
 
 - 허용한 호출은 매번 확인하지 않고 바로 실행된다.
 - 밖에서 들어온 작업은 OpenBot 도구와 MCP 앱을 쓰지 못한다. 답은 글로 받는다.
-- 로컬 stdio 방식에는 Node 18 이상이 필요하다. Docker 공식 이미지에는 `node`가 없을 수 있으니 `docker exec <컨테이너> node --version`을 먼저 확인한다. 없으면 HTTPS 방식을 쓴다.
+- 로컬 stdio 방식에는 Node 18 이상이 필요하다. Docker 공식 이미지에는 `node`가 없을 수 있으니 `docker exec <컨테이너> node --version`을 먼저 확인한다. 없으면 HTTPS 방식을 쓴다. OpenBot 호스팅이 아니면 [원격 접속 설정](https://github.com/openbot-hub/openbot/blob/main/docs/openbot-mcp-remote.md)을 먼저 해야 한다.
 - 안 쓰면 연결을 폐기한다.
